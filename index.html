@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fcf9f3">
+<title>George Grätzer</title>
+<meta name="description" content="George Grätzer, Distinguished Professor Emeritus at the University of Manitoba. Books and research in lattice theory, universal algebra, mathematical writing, and LaTeX.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff" crossorigin href="fonts/Newsreader.woff">
+<link rel="preload" as="font" type="font/woff" crossorigin href="fonts/DMSans.woff">
+<link rel="stylesheet" href="style.css">
+<style>
+body{background:#fcfaf5}
+main{text-align:center;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding-bottom:9vh}
+.panorama{position:relative;display:grid;place-items:center;isolation:isolate;height:43vw;min-height:265px}
+.panorama:before,.panorama:after{content:"";position:absolute;inset:0 auto 0 0;width:55%;background:url(budapest.webp) center 48%/cover;z-index:-1}
+.panorama:after{left:auto;right:0;background-image:url(toronto.webp);mask-image:linear-gradient(to left,black 82%,transparent)}
+.wash{position:absolute;inset:0;background:radial-gradient(ellipse min(16rem,56vw) min(5.6rem,17vw) at center,#fcfaf5 12%,rgba(252,250,245,.94) 45%,rgba(252,250,245,.68) 62%,transparent 100%)}
+h1{position:relative;font-size:min(2.5rem,9vw);white-space:nowrap;text-shadow:0 1px 14px white}
+nav{display:flex;justify-content:center;gap:1.25rem;margin:2.4rem auto 0;width:92%}
+nav .button{width:clamp(12rem,19vw,18rem);font-size:1.15rem;min-height:3.85rem;padding:.85rem .6rem}
+@media(max-width:740px){nav{flex-direction:column;align-items:center;gap:.85rem;margin-top:1.6rem}nav .button{width:min(82vw,21rem);min-height:3.35rem}.panorama{height:56vw;min-height:215px}main{padding-bottom:4vh}}
+</style></head>
+<body><main>
+<div class="panorama"><div class="wash"></div><h1>George Grätzer</h1></div>
+<nav aria-label="Publications">
+<a class="button" href="publications.html?type=books">Books</a>
+<a class="button" href="publications.html?type=research">Research Articles</a>
+<a class="button" href="publications.html?type=other">Others</a>
+</nav>
+</main></body></html>

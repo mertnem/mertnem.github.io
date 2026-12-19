@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fcf9f3">
+<title>George Grätzer</title>
+<meta name="description" content="George Grätzer, Distinguished Professor Emeritus at the University of Manitoba. Books and research in lattice theory, universal algebra, mathematical writing, and LaTeX.">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" as="font" type="font/woff" crossorigin href="fonts/Newsreader.woff">
+<link rel="preload" as="font" type="font/woff" crossorigin href="fonts/DMSans.woff">
+<link rel="stylesheet" href="style.css">
+<script defer src="common.js"></script>
+<script defer src="home.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="George Grätzer home"><img src="mark.svg" width="40" height="48" alt="">George Grätzer</a>
+    <nav class="nav" id="navigation" aria-label="Main">
+      <a href="./" data-section="top" aria-current="page">Home</a>
+      <a href="#books" data-section="books">Books</a>
+      <a href="#research" data-section="research">Research</a>
+      <a href="publications.html" data-section="publications">Publications</a>
+      <a href="#about" data-section="about">About</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="button outline contact-trigger" data-contact><i data-icon="mail"></i>Contact</button>
+      <button class="menubtn" aria-controls="navigation" aria-expanded="false" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="books wrap" aria-labelledby="books-title" id="books">
+    <div class="heading">
+      <h2 id="books-title">Selected Books</h2>
+      <div class="rule"></div>
+      <a class="plain all-books" href="publications.html?type=books">View all books</a>
+      <div class="slide-buttons">
+        <button class="round" id="prev" aria-label="Previous books" aria-controls="shelf"><i data-icon="prev"></i></button>
+        <button class="round" id="next" aria-label="Next books" aria-controls="shelf"><i data-icon="next"></i></button>
+      </div>
+    </div>
+    <div class="shelf" id="shelf" role="region" aria-label="Selected books" tabindex="0"></div>
+    <noscript><p>Browse the bibliography on <a class="plain" href="https://mathscinet.ams.org/mathscinet/MRAuthorID/76280">MathSciNet</a>.</p></noscript>
+  </section>
+
+  <section class="research" id="research" aria-labelledby="research-title">
+    <div class="wrap">
+      <div class="heading">
+        <h2 id="research-title">Recent Research</h2><div class="rule"></div>
+        <a class="plain" href="publications.html?type=research">Published papers</a>
+      </div>
+      <div class="papers" id="papers"></div>
+    </div>
+  </section>
+
+  <section class="lesson wrap" aria-labelledby="lesson-title">
+    <div class="explain">
+      <p class="kicker">Lattice theory</p>
+      <h2 id="lesson-title">What is a lattice?</h2>
+      <p>Take the positive divisors of 30. In the diagram, you can go up from 2 to 6 because 2 divides 6. A path going up always leads to a multiple.</p>
+      <p>Choose two different numbers. They have a <strong>greatest lower bound</strong> (their meet) and a <strong>least upper bound</strong> (their join). An ordered set in which every pair has a meet and a join is a lattice.</p>
+      <p id="answer" role="status" aria-live="polite"></p>
+    </div>
+    <div class="diagram">
+      <div class="drawing" role="group" aria-label="Choose two divisors of 30">
+        <svg viewBox="0 0 360 286" aria-hidden="true" id="lines"></svg>
+      </div>
+      <div class="legend"><span>Selected</span><span>Meet</span><span>Join</span></div>
+    </div>
+  </section>
+
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <figure>
+        <img src="portrait.jpg" width="2560" height="1691" loading="lazy" alt="George Grätzer with a lattice diagram on the board">
+        <figcaption>Photograph from <a href="https://www.fifty-five-plus.com/blog/profiles/gentleman-and-a-scholar/" target="_blank" rel="noopener">Fifty-Five Plus Magazine</a></figcaption>
+      </figure>
+      <div>
+        <p class="kicker">About me</p>
+        <h2 id="about-title">From Budapest to Winnipeg</h2>
+        <p>I grew up in Budapest, where Tamás Schmidt and I began working on lattice theory as undergraduates at Eötvös University. Our first papers appeared in 1957.</p>
+        <p>In 1966, I joined the University of Manitoba. Five years later, I founded the journal <a class="inline-link" href="https://www.algebrauniversalis.com/" target="_blank" rel="noopener"><em>Algebra Universalis</em></a>.</p>
+        <p>My first book on LaTeX began with a booklet I picked up in Kyoto. To learn AMS-LaTeX, it suggested I read two other manuals first. I wanted to give the reader a shorter way in.</p>
+        <div class="about-links">
+          <a class="plain" href="https://www.math.u-szeged.hu/~czedli/m/publ.pdf/czedli_interview-gratzer-2018.pdf" target="_blank" rel="noopener">Read the interview (PDF)</a>
+          <a class="plain" href="https://www.umanitoba.ca/science/directory/mathematics/george-gratzer" target="_blank" rel="noopener">University profile</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+<dialog id="book-dialog" aria-labelledby="book-title">
+  <div class="modal-body book-info">
+    <button class="close round" type="button" aria-label="Close" data-close><i data-icon="close"></i></button>
+    <div class="jacket"><img alt=""></div>
+    <div>
+      <p class="kicker">George Grätzer</p>
+      <h2 id="book-title"></h2>
+      <p class="meta"></p><p id="description"></p>
+      <a class="button" target="_blank" rel="noopener" id="publisher" href="https://link.springer.com/">View at the publisher</a>
+    </div>
+  </div>
+</dialog>
+<footer>
+  <div class="wrap bottom">
+    <a href="./" class="brand"><img src="mark.svg" width="35" height="40" alt="">George Grätzer</a>
+    <p>Department of Mathematics<br>University of Manitoba</p>
+    <a class="email" href="mailto:George.Gratzer@umanitoba.ca"><i data-icon="mail"></i>George.Gratzer@umanitoba.ca</a>
+    <a class="plain" href="#top">Back to top</a>
+  </div>
+</footer>
+<dialog id="contact" aria-labelledby="contact-title">
+  <div class="modal-body">
+    <button type="button" class="close round" aria-label="Close" data-close><i data-icon="close"></i></button>
+    <p class="kicker">Contact</p>
+    <h2 id="contact-title">George Grätzer</h2>
+    <p>Distinguished Professor Emeritus<br>Department of Mathematics<br>University of Manitoba</p>
+    <a class="email" href="mailto:George.Gratzer@umanitoba.ca"><i data-icon="mail"></i>George.Gratzer@umanitoba.ca</a>
+    <div class="actions">
+      <a class="button" href="mailto:George.Gratzer@umanitoba.ca">Write an email</a>
+      <button type="button" class="button outline" data-copy="George.Gratzer@umanitoba.ca"><i data-icon="copy"></i><span>Copy email</span></button>
+    </div>
+  </div>
+</dialog>
+</body>
+</html>
